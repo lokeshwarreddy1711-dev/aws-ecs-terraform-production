@@ -141,7 +141,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 🆘 Support
 
-- 📧 Email: support@yourcompany.com
+- 📧 Email: lokeshwarreddy.1711@gmail.com
 - 💬 Slack: #infrastructure-support
 - 📖 Wiki: [Internal Documentation](docs/)
 
